@@ -1,0 +1,18 @@
+# CCS build output
+Debug/
+Release/
+*.out
+*.obj
+*.map
+*.lst
+
+# CCS/Eclipse local files
+.settings/
+.launches/
+.metadata/
+.jxbrowser.userdata/
+dvt/
+RemoteSystemsTempFiles/
+
+# Not mine to publish
+*.pdf
