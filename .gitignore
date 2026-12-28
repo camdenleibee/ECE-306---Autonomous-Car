@@ -16,3 +16,6 @@ RemoteSystemsTempFiles/
 
 # Not mine to publish
 *.pdf
+
+
+!**/Compiled/LCD.obj
